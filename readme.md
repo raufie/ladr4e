@@ -9,3 +9,12 @@ Will use latex where I can, but it's time consuming so expect image scans mostly
 ## Exercises
 
 
+## Structure
+
+- exercises
+    - chapter_1
+        - 1A
+            - file1
+            - file 
+        - 1B
+            -
